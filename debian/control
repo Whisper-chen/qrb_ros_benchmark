@@ -1,0 +1,12 @@
+Source: ros-lyrical-qrb-ros-benchmark
+Section: misc
+Priority: optional
+Maintainer: Na Song <nasong@qti.qualcomm.com>
+Build-Depends: debhelper-compat(=13), ros-lyrical-ament-cmake, ros-lyrical-ament-cmake-auto, ros-lyrical-dmabuf-transport, ros-lyrical-qrb-ros-tensor-list-msgs, ros-lyrical-qrb-ros-transport-image-type, ros-lyrical-qrb-ros-transport-imu-type, ros-lyrical-qrb-ros-transport-point-cloud2-type, ros-lyrical-rclcpp, ros-lyrical-rclcpp-components, ros-lyrical-ros2-benchmark, ros-lyrical-ros2-benchmark-interfaces, ros-lyrical-sensor-msgs
+Homepage:
+Standards-Version: 3.9.2
+
+Package: ros-lyrical-qrb-ros-benchmark
+Architecture: any
+Depends: ${shlibs:Depends}, ${misc:Depends}, ros-lyrical-dmabuf-transport, ros-lyrical-qrb-ros-tensor-list-msgs, ros-lyrical-qrb-ros-transport-image-type, ros-lyrical-qrb-ros-transport-imu-type, ros-lyrical-qrb-ros-transport-point-cloud2-type, ros-lyrical-rclcpp, ros-lyrical-rclcpp-components, ros-lyrical-ros2-benchmark, ros-lyrical-ros2-benchmark-interfaces, ros-lyrical-sensor-msgs
+Description: QRB ROS benchmark
